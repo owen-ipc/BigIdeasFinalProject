@@ -7,15 +7,15 @@ Our final project evaluates Pittsburgh neighborhoods to determine the overall be
 
 ## Team Members & Data Sets
 
-**Andrew Snyder** - *Pittsburgh Police Arrest Data*
+**Andrew Snyder** - *Pittsburgh Police Arrest Data* - ads610@pitt.edu
 
 https://data.wprdc.org/dataset/arrest-data
 
-**Danny Wan** – *City of Pittsburgh Trees*
+**Danny Wan** – *City of Pittsburgh Trees* - daw275@pitt.edu
 
 https://data.wprdc.org/dataset/city-trees
 
-**Owen Arnold** – *Firearm Seizures Per Capita*
+**Owen Arnold** – *Firearm Seizures Per Capita* - 
 
 https://data.wprdc.org/dataset/pbp-fire-arm-seizures
 
