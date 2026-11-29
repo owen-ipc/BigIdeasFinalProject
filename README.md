@@ -15,7 +15,7 @@ https://data.wprdc.org/dataset/arrest-data
 
 https://data.wprdc.org/dataset/city-trees
 
-**Owen Arnold** – *Firearm Seizures Per Capita* - 
+**Owen Arnold** – *Firearm Seizures Per Capita* - oga27@pitt.edu
 
 https://data.wprdc.org/dataset/pbp-fire-arm-seizures
 
