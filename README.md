@@ -11,10 +11,7 @@ Our final project evaluates Pittsburgh neighborhoods to determine the overall "b
 _Pittsburgh Police Arrest Data_ -
 https://data.wprdc.org/dataset/arrest-data
 
-**Danny Wan** – *Pittsburgh City Trees Data*
-
-_Pittsburgh Trees Data_ -
-https://data.wprdc.org/dataset/city-trees/resource/1515a93c-73e3-4425-9b35-1cd11b2196da
+**Danny Wan - daw275@pitt.edu**
 
 **Owen Arnold** – *Firearm Seizures Per Capita*
 ___
