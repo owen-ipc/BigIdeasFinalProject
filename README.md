@@ -7,8 +7,7 @@ Our final project evaluates Pittsburgh neighborhoods to determine the overall "b
 
 ## Team Members & Data Sets
 
-**Andrew Snyder - ads610@pitt.edu**
-_Pittsburgh Police Arrest Data_ -
+**Andrew Snyder** - *Pittsburgh Police Arrest Data*
 
 https://data.wprdc.org/dataset/arrest-data
 
